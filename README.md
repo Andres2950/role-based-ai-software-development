@@ -1,2 +1,3 @@
-# role-based-ai-software-development
-A repository with multiple role-based ai arquitechtures, made for software development. Each arquitecture is made to follow a specific development flow.
+# Role Based AI Software Development
+A repository with multiple role-based AI architectures, made for software development. Each architecture is made to follow a specific development flow.
+
