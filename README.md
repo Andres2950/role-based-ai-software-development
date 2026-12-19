@@ -7,14 +7,17 @@ They are made to be used in Cursor IDE so they use MDC rules, but since it is ju
 ## Architectures
 
 Each architecture can be found in a directory inside of the root of the repo. 
+Each pipeline contains roles that are interpreted by an agent, some roles are reused in the architectures.
+Feel free to remove or add any necessary roles for your specific case.
+Furthermore, theses pipelines can and should be complemented with SKILLS so that the agent works with the technologies you are using.
 
-### Kanban pipeline
+### Kanban pipeline for web development
 
 A continuous agent pipeline. The Product Owner writes user stories with Gherkin criteria. A Flow Manager keeps a board, replenishes READY, and pulls one story at a time. That story then moves through the layers it needs: database, backend, frontend, documentation, and QA. After you approve it, the next story is pulled.
 
 Working with it feels like a steady queue. You approve stories onto the board, then watch one item move from READY to DONE. Priority, dependencies, and the WIP limit of 1 decide what comes next.
 
-### Sprint pipeline
+### Sprint pipeline for web development
 
 A sprint-batched agent pipeline. The Product Owner writes user stories, a Business Analyst turns them into use cases, and a diagrammer produces UML. You then give sprint goals, and a Sprint Planner selects the stories for that sprint. Each selected story moves through the same build layers, one at a time, with QA and your approval. When the sprint plan is empty, you set the next goals.
 
